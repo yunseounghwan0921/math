@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="b">
+        <button onclick="직방()" >직방</button>
+        <button onclick="원방()">원방</button>
+        <button onclick="집합()">집합</button>
+        <button onclick="명제()">명제</button>
+    </div>
+    
+    <fieldset id="line" class="line, w" >
+        <legend>직방</legend>
+        <p>직선의 방정식은 점과 기울기를 이용해 <strong>y-y₁=m(x-x₁)</strong> 형태로 나타내거나,<br>
+             <strong>기울기 m과 y절편 n을 이용해 y=mx+n</strong> 형태로 나타낼 수 있습니다<br>
+              또한, <strong>ax+by+c=0</strong> 형태의 일반형으로도 표현할 수 있으며,<br>
+               이 형태로는 y축과 평행한 직선을 포함하여 모든 직선을 나타낼 수 있습니다. </p>
+        <p>직선의 방정식 표현 형태<br>
+            점 (x₁, y₁)을 지나고 기울기가 m인 직선의 방정식은 `y-y₁=m(x-x₁)`입니다. <br>
+            기울기가 m이고 y절편이 n인 직선의 방정식은 y=mx+n입니다. <br><br>
+            <strong>일반형</strong>: ax+by+c=0 형태로 표현할 수 있으며, x와 y에 대한 1차 방정식은 항상 직선을 나타냅니다. <br>
+            이 형태는 y축과 평행한 직선(기울기-절편 형태로는 표현이 어려운 경우)도 나타낼 수 있습니다. 
+        </p>
+        <button onclick="line_close()">닫기</button>
+    </fieldset>
+    <fieldset id="circle" class="circle, w" >
+        <legend>원방</legend>
+        <p>원의 방정식은 좌표평면 위 한 정점(중심)으로부터 일정한 거리(반지름)에 있는 모든 점들의 집합을 의미하며, <br>
+             표준형으로는 (x - a)² + (y - b)² = r² 꼴로 나타냅니다. <br>
+             원의 방정식을 구하려면 중심의 좌표 (a, b)와 반지름 r을 알아야 합니다. <br>
+             <strong>표준형</strong>: (x - a)² + (y - b)² = r² <br>
+             <strong>일반형</strong>: x² + y² + Ax +By + C = 0
+             </p>
+             <button onclick="circle_close()">닫기</button>
+    </fieldset>
+
+
+    
+    
+
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+.line {
+    display: none;
+    padding: 0%;
+}
+
+.circle {
+    display: none;
+    padding: 0%;
+}
+
+.b {
+    margin-left: 670px;
+    padding: 20px;
+}
+
+.w {
+    width: 500px;
+}
